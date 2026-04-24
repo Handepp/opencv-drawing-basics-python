@@ -1,2 +1,14 @@
-# opencv-drawing-basics-python
-Basic OpenCV project demonstrating drawing functions such as text, rectangles, circles, and FPS overlay on webcam stream.
+# OpenCV Drawing Basics (Python)
+
+This project demonstrates basic drawing functions in OpenCV such as:
+
+- Text overlay
+- Rectangle drawing
+- Circle drawing
+- FPS calculation
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python main.py
